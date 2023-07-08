@@ -12,7 +12,7 @@ The same with Tasker (System - Send intent):
 
 The following commands are available:
 
-* `apps_menu`
+* `apps_menu:[style_or_script_name]`
 * `screen_off`
 * `screen_off_root`
 * `refresh`
