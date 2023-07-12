@@ -29,17 +29,15 @@ The following commands are available:
 * `scroll_down`
 * `scroll_up_or_search`
 * `one_handed`
-* `add_note`
-* `add_note:TEXT`
-* `add_task`
-* `add_task:TEXT:YYYY-MM-DD-HH-MM`
+* `add_note:[text]`
+* `add_task:[text]:[YYYY-MM-DD-HH-MM]`
 * `private_mode`
 * `settings`
 * `quick_menu`
-* `theme:NAME`
-* `iconpack:PKG_NAME`
-* `add_widget:NAME:[position]`
-* `remove_widget:position`
+* `theme:<name>`
+* `iconpack:<package_name>`
+* `add_widget:<name>:[position]`
+* `remove_widget:<position>`
 
 To prevent third-party (malicious) applications from gaining the ability to control the launcher and write text to the widget, you can set a password to access the launcher. This password must be specified each time a command or text is sent:
 
