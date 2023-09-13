@@ -8,7 +8,7 @@ adb shell am broadcast -a ru.execbit.aiolauncher.COMMAND --es cmd apps_menu
 
 The same with Tasker (System - Send intent):
 
-<img src="https://aiolauncher.app/tasker2.png" height="400"/>
+<img src="https://aiolauncher.app/tasker.png" height="400"/>
 
 The following commands are available:
 
