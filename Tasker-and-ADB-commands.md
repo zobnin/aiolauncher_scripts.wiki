@@ -28,6 +28,7 @@ The following commands are available:
 * `scroll_up`
 * `scroll_down`
 * `scroll_up_or_search`
+* `shortcuts`
 * `one_handed`
 * `add_note:[text]`
 * `add_task:[text]:[YYYY-MM-DD-HH-MM]`
