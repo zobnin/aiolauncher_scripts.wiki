@@ -34,6 +34,7 @@ The following commands are available:
 * `add_task:[text]:[YYYY-MM-DD-HH-MM]`
 * `private_mode`
 * `settings`
+* `ui_settings`
 * `quick_menu`
 * `theme:<name>`
 * `iconpack:<package_name>`
