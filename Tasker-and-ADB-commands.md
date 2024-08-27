@@ -32,12 +32,13 @@ The following commands are available:
 * `one_handed`
 * `add_note:[text]`
 * `add_task:[text]:[YYYY-MM-DD-HH-MM]`
-* `add_purchase:[amount][currency]:[comment]
+* `add_purchase:[amount][currency]:[comment]`
 * `private_mode`
 * `settings`
 * `ui_settings`
 * `quick_menu`
 * `theme:<name>`
+* `profile:<name>`
 * `iconpack:<package_name>`
 * `add_widget:<name>:[position]`
 * `remove_widget:<position>`
