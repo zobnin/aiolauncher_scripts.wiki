@@ -38,7 +38,8 @@ The following commands are available:
 * `ui_settings`
 * `quick_menu`
 * `theme:<name>`
-* `profile:<name>`
+* `save_profile:<name>`
+* `restore_profile:<name>`
 * `iconpack:<package_name>`
 * `add_widget:<name>:[position]`
 * `remove_widget:<position>`
