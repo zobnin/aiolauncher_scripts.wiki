@@ -2,6 +2,7 @@ Internal widget names to use in the `add_widget` functions and actions:
 
 * `weather`
 * `weatheronly`
+* `weatherw`
 * `clock`
 * `alarm`
 * `worldclock`
