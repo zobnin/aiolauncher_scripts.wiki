@@ -37,6 +37,7 @@ The following commands are available:
 * `settings`
 * `ui_settings`
 * `quick_menu`
+* `desktop_lock`
 * `theme:<name>`
 * `save_profile:<name>`
 * `restore_profile:<name>`
