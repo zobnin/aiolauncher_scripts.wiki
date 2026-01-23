@@ -12,38 +12,51 @@ The same with Tasker (System - Send intent):
 
 The following commands are available:
 
-* `apps_menu:[style_or_script_name]`
-* `screen_off`
-* `screen_off_root`
-* `refresh`
-* `notify`
-* `search`
-* `dialer`
-* `camera`
-* `flashlight`
-* `voice`
-* `headers`
-* `fold`
-* `unfold`
-* `scroll_up`
-* `scroll_down`
-* `scroll_up_or_search`
-* `shortcuts`
-* `one_handed`
-* `add_note:[text]`
-* `add_task:[text]:[YYYY-MM-DD-HH-MM]`
-* `add_purchase:[amount][currency]:[comment]`
-* `private_mode`
-* `settings`
-* `ui_settings`
-* `quick_menu`
-* `desktop_lock`
-* `theme:<name>`
-* `save_profile:<name>`
-* `restore_profile:<name>`
-* `iconpack:<package_name>`
-* `add_widget:<name>:[position]`
-* `remove_widget:<position>`
+```
+apps_menu:[style_or_script_name]
+screen_off
+screen_off_root
+refresh
+notify
+search
+dialer
+camera
+flashlight
+voice
+headers
+fold
+unfold
+scroll_up
+scroll_down
+scroll_up_or_search
+shortcuts
+one_handed
+add_note:[text]
+add_task:[text]:[YYYY-MM-DD-HH-MM]
+add_purchase:[amount][currency]:[comment]
+add_calendar_event
+start_timer:<milliseconds>
+start_record
+stop_record
+player_previous
+player_next
+player_pause
+clear_notifications
+private_mode
+settings
+ui_settings
+quick_menu
+desktop_lock
+cloud_backup
+theme:<name>
+save_profile:<name>
+restore_profile:<name>
+iconpack:<package_name>
+add_widget:<name>:[position]
+remove_widget:<position>
+fold_widget:<position>
+unfold_widget:<position>
+```
 
 Also, you can use the command interface to launch applications. Use a command in the following format:
 
