@@ -18,7 +18,7 @@ screen_off
 screen_off_root
 refresh
 notify
-search
+search:[text]
 dialer
 camera
 flashlight
@@ -31,6 +31,7 @@ scroll_down
 scroll_up_or_search
 shortcuts
 one_handed
+right_handed
 add_note:[text]
 add_task:[text]:[YYYY-MM-DD-HH-MM]
 add_purchase:[amount][currency]:[comment]
