@@ -47,7 +47,6 @@ private_mode
 settings
 ui_settings
 quick_menu
-desktop_lock
 cloud_backup
 theme:<name>
 save_profile:<name>
