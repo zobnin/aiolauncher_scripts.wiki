@@ -19,6 +19,7 @@ screen_off_root
 refresh
 notify
 search:[text]
+dial:<number>
 dialer
 camera
 flashlight
@@ -39,6 +40,7 @@ add_calendar_event
 start_timer:<milliseconds>
 start_record
 stop_record
+send_sms:<number>
 player_previous
 player_next
 player_pause
